@@ -1,8 +1,8 @@
-<img width="800" height="464" alt="ScreenRecording2026-12-11014416online-video-cutter com-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/8efeb7b6-c7aa-4775-8103-5f92f8114a51" /># ESP32-S3 Motion Detection Camera
 
-Phát hiện chuyển động bằng camera OV3660 trên ESP32-S3 và gửi ảnh về Discord qua bot.
+## Phát hiện chuyển động bằng camera OV3660 trên ESP32-S3 và gửi ảnh về Discord qua bot.
 
-<img width="800" height="464" alt="ScreenRecording2026-12-11014416online-video-cutter com-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/52ecf496-889d-4272-a054-3fd9d1867282" />
+
+<img width="400" height="232" alt="ScreenRecording2026-12-11014416online-video-cutter com-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/52ecf496-889d-4272-a054-3fd9d1867282" />
 
 
 ## Phần cứng
