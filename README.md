@@ -19,13 +19,10 @@
 
 ## Cách hoạt động
 - Camera chụp ảnh **JPEG VGA (640x480)** bằng bộ nén phần cứng, dùng chung cho stream và cảnh báo.
-- Mỗi khung được giải nén thu nhỏ còn **160x120** (`jpg2rgb565`), đổi sang ảnh xám rồi so với khung trước.
-- Pixel lệch > 25 được tính là thay đổi.
+- Mỗi khung được giải nén thu nhỏ còn **160x120** (dùng jpg2rgb565), đổi sang ảnh xám rồi so với khung trước.
+- Giá trịPixel lệch > 25 được tính là thay đổi.
 - Nếu 5% đến 60% số pixel thay đổi (960 đến 11520) thì báo chuyển động và gửi ảnh JPEG gốc lên Discord qua Bot API.
 
 ## Hạn chế
 - Chưa có thời gian chờ giữa các lần gửi.
-- Dễ báo nhầm khi ánh sáng thay đổi đột ngột.
-- Chỉ xem được stream trong mạng nội bộ.
-
-> Không đưa token bot và mật khẩu WiFi lên GitHub.
+- Stream video trong ánh sáng tối xuất hiện nhiễu 
