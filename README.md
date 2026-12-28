@@ -1,6 +1,6 @@
 ## Camera an ninh ESP32-S3: stream video, phát hiện chuyển động và gửi ảnh về Discord
-
-<img width="400" height="232" alt="ScreenRecording2026-12-11014416online-video-cutter com-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/52ecf496-889d-4272-a054-3fd9d1867282" />
+STREAM VIDEO:
+https://github.com/user-attachments/assets/ce2f58f2-4871-43c4-835b-16a68db1a5ff
 
 ## Phần cứng
 - Board ESP32-S3 có PSRAM, camera OV3660
