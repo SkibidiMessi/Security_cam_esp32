@@ -1,5 +1,6 @@
 ## Camera an ninh ESP32-S3: stream video, phát hiện chuyển động và gửi ảnh về Discord
 STREAM VIDEO:
+
 https://github.com/user-attachments/assets/ce2f58f2-4871-43c4-835b-16a68db1a5ff
 
 ## Phần cứng
