@@ -3,6 +3,11 @@ STREAM VIDEO:
 
 https://github.com/user-attachments/assets/ce2f58f2-4871-43c4-835b-16a68db1a5ff
 
+Gửi ảnh chuyển động:
+
+https://github.com/user-attachments/assets/82058ebc-48b3-4601-9585-dd3a78c104a5
+
+
 ## Phần cứng
 - Board ESP32-S3 có PSRAM, camera OV3660
 - Cáp USB
